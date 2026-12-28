@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SmoothScroll } from "@/components/smooth-scroll";
+import { IntroScreen } from "@/components/intro-screen";
+import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
   title: "KÔRÉ — L'élégance se façonne à la main",
@@ -20,8 +22,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="fr">
       <body>
         <SmoothScroll />
+        <IntroScreen />
         <SiteHeader />
         <main>{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );
